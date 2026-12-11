@@ -1,14 +1,25 @@
 ### Hi there 👋, I'm Wenhao Chen
 
-- :seedling: Ph.D. student in Computer Science at the University of Waterloo, advised by Prof. Hong Zhang.
+- 🎓 Expected to graduate from the University of Waterloo with a master's degree in Computer Science in April 2027.
 
-- :thinking: I work on LLM serving systems: prefill/decode scheduling and parallelism.
+> [!TIP]
+> **🚀 Actively Seeking Full-Time Opportunities (2027)**
+>
+> **Technical Interests:**
+> - LLM inference and serving frameworks
+> - LLM training infrastructure (pre-training and post-training / RL)
+>
+> **Preferred Locations:**
+> - 🇨🇳 China — Shanghai, Hangzhou, Beijing
+> - 🇺🇸 United States — Washington, California, Texas
+> - 🇦🇺 Australia — Melbourne, Sydney
+>
+> Feel free to reach out if my background aligns with what your team is building!
+>
+> 📄 [CV](https://github.com/CWHer/cwher/blob/main/CV.pdf) (updated Dec 2026) · 📫 [cwher@outlook.com](mailto:cwher@outlook.com)
 
-- :briefcase: Previously: Founding Engineer at Reactor (real-time world models), ML Systems Engineer at HPC-AI Tech (core developer of [Colossal-AI](https://github.com/hpcaitech/ColossalAI)), research intern at Microsoft Research Asia.
-
-- :star: B.Eng. in Computer Science and Technology from [Shanghai Jiao Tong University](https://en.sjtu.edu.cn/) (Zhiyuan Honors Program), 2023.
-
-- 💬 More about me ([CV](https://github.com/CWHer/cwher/blob/main/CV.pdf), latest update 2026/11) · 📫 cwher@outlook.com
+- 💼 Previously: Founding Engineer at Reactor (real-time world models), ML Systems Engineer at HPC-AI Tech (core developer of [Colossal-AI](https://github.com/hpcaitech/ColossalAI)), and research intern at Microsoft Research Asia.
+- ⭐ B.Eng. in Computer Science and Technology from [Shanghai Jiao Tong University](https://en.sjtu.edu.cn/) (Zhiyuan Honors Program), 2023.
 
 <!--
 **CWHer/cwher** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
