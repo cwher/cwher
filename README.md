@@ -11,7 +11,7 @@
 >
 > **Preferred Locations:**
 > - 🇨🇳 China — Shanghai, Hangzhou, Beijing
-> - 🇺🇸 United States — Washington, California, Texas
+> - 🇺🇸 United States — California, Washington, Texas
 > - 🇦🇺 Australia — Melbourne, Sydney
 >
 > Feel free to reach out if my background aligns with what your team is building!
